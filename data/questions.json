@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "When you start a new task, you usually…",
+    "answers": [
+      { "text": "Start immediately and adjust as you go.", "value": "Red" },
+      { "text": "Clarify requirements, plan, and define success criteria.", "value": "Blue" },
+      { "text": "Get excited, talk it through, and build momentum.", "value": "Yellow" },
+      { "text": "Check who's involved and make sure everyone's aligned/comfortable.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "In group discussions, you tend to…",
+    "answers": [
+      { "text": "Drive toward a decision quickly.", "value": "Red" },
+      { "text": "Ask precise questions and point out gaps or inconsistencies.", "value": "Blue" },
+      { "text": "Keep energy up, generate ideas, and persuade.", "value": "Yellow" },
+      { "text": "Invite quieter voices and reduce tension.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "If a deadline is at risk, you…",
+    "answers": [
+      { "text": "Take control, reassign, push, and cut scope fast.", "value": "Red" },
+      { "text": "Diagnose the cause, re-plan, and prevent recurrence.", "value": "Blue" },
+      { "text": "Rally the team and sell a motivating path forward.", "value": "Yellow" },
+      { "text": "Stabilise relationships and get quiet buy-in to avoid friction.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Your strongest 'value' at work is…",
+    "answers": [
+      { "text": "Getting results, fast.", "value": "Red" },
+      { "text": "Getting it right, properly.", "value": "Blue" },
+      { "text": "Making it inspiring, compelling, and optimistic.", "value": "Yellow" },
+      { "text": "Making it harmonious, supportive, and steady.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "You prefer colleagues who are…",
+    "answers": [
+      { "text": "Direct and decisive.", "value": "Red" },
+      { "text": "Competent and accurate.", "value": "Blue" },
+      { "text": "Positive and expressive.", "value": "Yellow" },
+      { "text": "Kind and dependable.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "In conflict, you usually…",
+    "answers": [
+      { "text": "Confront it directly and move on.", "value": "Red" },
+      { "text": "Stick to facts, logic, and evidence.", "value": "Blue" },
+      { "text": "Use humour/charm and reframe to keep it light.", "value": "Yellow" },
+      { "text": "Try to smooth it over and avoid escalation.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "When you communicate, you're more likely to…",
+    "answers": [
+      { "text": "Be brief and action-oriented.", "value": "Red" },
+      { "text": "Be detailed and precise.", "value": "Blue" },
+      { "text": "Be enthusiastic and story-driven.", "value": "Yellow" },
+      { "text": "Be considerate and diplomatic.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "In meetings, you get impatient when…",
+    "answers": [
+      { "text": "People waffle and avoid decisions.", "value": "Red" },
+      { "text": "People are sloppy, vague, or unprepared.", "value": "Blue" },
+      { "text": "People are negative or shut down possibilities.", "value": "Yellow" },
+      { "text": "People argue aggressively or create tension.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "When making decisions, you rely most on…",
+    "answers": [
+      { "text": "Speed and impact.", "value": "Red" },
+      { "text": "Data and correctness.", "value": "Blue" },
+      { "text": "Intuition and possibilities.", "value": "Yellow" },
+      { "text": "People and stability.", "value": "Green" }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Your natural pace is…",
+    "answers": [
+      { "text": "Fast, intense, and focused on outcomes.", "value": "Red" },
+      { "text": "Measured, methodical, and quality-driven.", "value": "Blue" },
+      { "text": "Fast, spontaneous, and socially energised.", "value": "Yellow" },
+      { "text": "Steady, patient, and consistent.", "value": "Green" }
+    ]
+  }
+]

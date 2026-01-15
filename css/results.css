@@ -1,0 +1,277 @@
+/* ==========================================
+   Results Page Styles
+   ========================================== */
+
+.results-container {
+    max-width: 900px;
+}
+
+.results-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Primary Result Section */
+.primary-result {
+    text-align: center;
+}
+
+.results-title {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.personality-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.personality-color {
+    width: 120px;
+    height: 120px;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--spacing-md);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.personality-color.red {
+    background: linear-gradient(135deg, #FF4444 0%, #CC0000 100%);
+}
+
+.personality-color.blue {
+    background: linear-gradient(135deg, #4444FF 0%, #0000CC 100%);
+}
+
+.personality-color.yellow {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+}
+
+.personality-color.green {
+    background: linear-gradient(135deg, #44DD44 0%, #008000 100%);
+}
+
+.personality-name {
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.personality-description {
+    font-size: var(--font-size-subtitle);
+    color: var(--color-tertiary);
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Section Titles */
+.section-title {
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Percentages Grid */
+.percentages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.percentage-item {
+    text-align: center;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    background-color: var(--color-background);
+}
+
+.percentage-color {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-full);
+    margin: 0 auto var(--spacing-sm);
+}
+
+.percentage-color.red {
+    background: linear-gradient(135deg, #FF4444 0%, #CC0000 100%);
+}
+
+.percentage-color.blue {
+    background: linear-gradient(135deg, #4444FF 0%, #0000CC 100%);
+}
+
+.percentage-color.yellow {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+}
+
+.percentage-color.green {
+    background: linear-gradient(135deg, #44DD44 0%, #008000 100%);
+}
+
+.percentage-label {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-xs);
+}
+
+.percentage-value {
+    font-size: var(--font-size-h2);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+/* Accordions Container */
+.accordions-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+/* Book Cards */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.book-card {
+    border: 1px solid #e0e0e0;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.book-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.book-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--spacing-md);
+    background-color: var(--color-background);
+}
+
+.book-title {
+    font-size: var(--font-size-h4);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-dark);
+}
+
+.book-description {
+    font-size: var(--font-size-body);
+    color: var(--color-tertiary);
+    margin-bottom: var(--spacing-md);
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+.book-price {
+    font-size: var(--font-size-subtitle);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.book-button {
+    width: 100%;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.action-buttons button {
+    min-width: 180px;
+}
+
+/* Toast Notification */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    transition: all var(--transition-medium);
+    z-index: 1000;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .results-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .personality-color {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .percentages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .action-buttons button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .results-card {
+        padding: var(--spacing-md);
+    }
+    
+    .personality-color {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .percentages-grid {
+        gap: var(--spacing-sm);
+    }
+    
+    .percentage-color {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .book-image {
+        height: 250px;
+    }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Results | What Colour Idiot Am I?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/results.css">
+</head>
+<body>
+    <main class="main-content">
+        <div class="container results-container">
+            <!-- Primary Result -->
+            <div class="results-card primary-result">
+                <h1 class="results-title">Your Personality Type</h1>
+                <div class="personality-badge" id="primary-personality">
+                    <div class="personality-color" id="personality-color"></div>
+                    <h2 class="personality-name" id="personality-name">Loading...</h2>
+                </div>
+                <p class="personality-description" id="primary-description">
+                    Loading your personality description...
+                </p>
+            </div>
+            
+            <!-- All Personality Percentages -->
+            <div class="results-card">
+                <h3 class="section-title">Your Personality Breakdown</h3>
+                <div class="percentages-grid" id="percentages-grid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Other Personality Types (Accordions) -->
+            <div class="results-card">
+                <h3 class="section-title">Learn About Other Types</h3>
+                <div class="accordions-container" id="other-personalities">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Book Recommendations -->
+            <div class="results-card">
+                <h3 class="section-title">Recommended Reading</h3>
+                <p class="body-text mb-md">
+                    Based on your personality type, here are some books that might interest you:
+                </p>
+                <div class="books-grid" id="books-grid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-secondary" onclick="retakeQuiz()">
+                    Retake Quiz
+                </button>
+                <button class="btn-primary" onclick="shareQuiz()">
+                    Share Quiz
+                </button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p class="caption">
+            This quiz is for entertainment purposes only and is not a professional psychological assessment.
+        </p>
+    </footer>
+    
+    <!-- Toast notification for copy success -->
+    <div id="toast" class="toast">Link copied to clipboard!</div>
+    
+    <script src="js/results.js"></script>
+</body>
+</html>

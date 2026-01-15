@@ -1,0 +1,97 @@
+/* ==========================================
+   Quiz Page Styles
+   ========================================== */
+
+.quiz-container {
+    max-width: 700px;
+}
+
+.quiz-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.question-text {
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Answer Options */
+.radio-group {
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Quiz Navigation */
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.quiz-navigation button {
+    flex: 1;
+    max-width: 200px;
+}
+
+#back-btn {
+    margin-right: auto;
+}
+
+#next-btn {
+    margin-left: auto;
+}
+
+/* Hide back button on first question */
+.quiz-navigation.first-question #back-btn {
+    visibility: hidden;
+}
+
+/* Progress Bar Specific Styles */
+.progress-container {
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .quiz-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .question-text {
+        min-height: 60px;
+        font-size: var(--font-size-h3);
+    }
+}
+
+@media (max-width: 480px) {
+    .quiz-card {
+        padding: var(--spacing-md);
+    }
+    
+    .question-text {
+        min-height: 50px;
+    }
+    
+    .quiz-navigation {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+    
+    .quiz-navigation button {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    /* Reverse order for mobile: Next on top, Previous below */
+    .quiz-navigation {
+        flex-direction: column-reverse;
+    }
+}

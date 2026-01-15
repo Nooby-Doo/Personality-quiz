@@ -1,0 +1,18 @@
+{
+  "Red": {
+    "name": "Red - Driver / Dominant",
+    "description": "Reds tend to prioritise results, speed, and control of outcomes. They like clear goals, quick decisions, and direct communication. When Red is a strong influence (whether it's your dominant colour or a sizeable secondary), you'll often default to: 'What's the objective, what's blocking us, and what are we doing next?' You're comfortable with disagreement if it gets to the point, and you'd rather move with imperfect information than stall. At higher intensity, Red energy can feel forceful: impatience with hesitation, a low tolerance for inefficiency, and a tendency to push past nuance or feelings. At a milder level, it shows up more as healthy decisiveness and momentum – you can be firm without steamrolling, and you can drive clarity when others are drifting."
+  },
+  "Blue": {
+    "name": "Blue - Analyst / Detail-oriented",
+    "description": "Blues tend to prioritise accuracy, logic, and quality. They like clear definitions, evidence, and well-thought-through plans. When Blue is a strong influence, you'll often be the person who notices what doesn't add up, asks the precise question, and improves the work by tightening assumptions, edge cases, and criteria. You usually prefer being correct and consistent over being quick or flashy. At higher intensity, Blue can tip into over-analysis, perfectionism, or coming across as critical because you're constantly stress-testing. At a milder level, it's less 'perfection at all costs' and more structured thinking and reliability – you bring rigor without slowing everything down, and you raise the bar without draining energy."
+  },
+  "Yellow": {
+    "name": "Yellow - Energiser / Influencer",
+    "description": "Yellows tend to prioritise possibility, connection, and momentum through people. They like brainstorming, storytelling, and keeping things optimistic and moving. When Yellow is a strong influence, you're often the person who creates enthusiasm, reframes problems into opportunities, and gets buy-in through energy and persuasion. You're comfortable with ambiguity if it means unlocking new directions. At higher intensity, Yellow can become scattered, overly optimistic, or light on follow-through and detail. At a milder level, it shows up as warmth, creativity, and social glue – you can bring lift and ideas without losing focus, and you can motivate others without needing to be the centre of attention."
+  },
+  "Green": {
+    "name": "Green - Stabiliser / Supportive",
+    "description": "Greens tend to prioritise harmony, steadiness, and trust. They like predictability, collaboration, and low-friction progress. When Green is a strong influence, you're often the person who keeps the team stable: you listen well, you're patient, you build alignment, and you make change feel safe and workable. You prefer durable agreements over dramatic wins. At higher intensity, Green can become conflict-avoidant, slow to change, or reluctant to take firm positions. At a milder level, it looks like calm consistency – you create psychological safety and continuity while still being able to make calls and handle tension when needed."
+  }
+}

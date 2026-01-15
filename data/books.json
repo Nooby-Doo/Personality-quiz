@@ -1,0 +1,94 @@
+{
+  "Red": [
+    {
+      "title": "Extreme Ownership",
+      "description": "Leadership lessons from Navy SEALs on taking charge and getting results.",
+      "price": "$17.99",
+      "image": "https://via.placeholder.com/200x300/FF4444/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1250183863?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "The 48 Laws of Power",
+      "description": "Strategic principles for gaining and maintaining power in any situation.",
+      "price": "$19.99",
+      "image": "https://via.placeholder.com/200x300/FF4444/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0140280197?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "Start With Why",
+      "description": "Discover how great leaders inspire action and drive results.",
+      "price": "$16.99",
+      "image": "https://via.placeholder.com/200x300/FF4444/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1591846447?tag=YOUR-AFFILIATE-ID"
+    }
+  ],
+  "Blue": [
+    {
+      "title": "Thinking, Fast and Slow",
+      "description": "Deep dive into how we think and make decisions using logic and analysis.",
+      "price": "$18.99",
+      "image": "https://via.placeholder.com/200x300/4444FF/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0374533555?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "Deep Work",
+      "description": "Rules for focused success in a distracted world through systematic approaches.",
+      "price": "$16.99",
+      "image": "https://via.placeholder.com/200x300/4444FF/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1455586692?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "The Checklist Manifesto",
+      "description": "How to get things right through systems, processes, and attention to detail.",
+      "price": "$15.99",
+      "image": "https://via.placeholder.com/200x300/4444FF/FFFFFF?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0312430000?tag=YOUR-AFFILIATE-ID"
+    }
+  ],
+  "Yellow": [
+    {
+      "title": "How to Win Friends and Influence People",
+      "description": "The classic guide to connecting with others and building relationships.",
+      "price": "$14.99",
+      "image": "https://via.placeholder.com/200x300/FFD700/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0671027034?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "Talk Like TED",
+      "description": "Master the art of public speaking and inspiring presentations.",
+      "price": "$17.99",
+      "image": "https://via.placeholder.com/200x300/FFD700/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1250061539?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "The Charisma Myth",
+      "description": "Develop your personal magnetism and ability to connect with anyone.",
+      "price": "$16.99",
+      "image": "https://via.placeholder.com/200x300/FFD700/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1591845947?tag=YOUR-AFFILIATE-ID"
+    }
+  ],
+  "Green": [
+    {
+      "title": "The 7 Habits of Highly Effective People",
+      "description": "Timeless wisdom on creating harmony and balance in your life.",
+      "price": "$15.99",
+      "image": "https://via.placeholder.com/200x300/44DD44/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/1982137274?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "Dare to Lead",
+      "description": "Build trust and support others through empathetic leadership.",
+      "price": "$18.99",
+      "image": "https://via.placeholder.com/200x300/44DD44/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0399592520?tag=YOUR-AFFILIATE-ID"
+    },
+    {
+      "title": "The Five Dysfunctions of a Team",
+      "description": "Create cohesive, supportive teams that work together harmoniously.",
+      "price": "$16.99",
+      "image": "https://via.placeholder.com/200x300/44DD44/000000?text=Book+Cover",
+      "affiliateLink": "https://www.amazon.com/dp/0787960756?tag=YOUR-AFFILIATE-ID"
+    }
+  ]
+}

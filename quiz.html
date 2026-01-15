@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | What Colour Idiot Am I?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+    <main class="main-content">
+        <div class="container quiz-container">
+            <!-- Progress Indicator -->
+            <div class="progress-container">
+                <p class="progress-text">
+                    Question <span id="current-question-num">1</span> of <span id="total-questions">10</span>
+                </p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            
+            <!-- Quiz Card -->
+            <div class="quiz-card">
+                <h2 id="question-text" class="question-text">
+                    Loading question...
+                </h2>
+                
+                <div class="radio-group" id="answers-container">
+                    <!-- Answers will be dynamically inserted here -->
+                </div>
+                
+                <!-- Navigation Buttons -->
+                <div class="quiz-navigation">
+                    <button class="btn-secondary" id="back-btn" onclick="previousQuestion()">
+                        Previous
+                    </button>
+                    <button class="btn-primary" id="next-btn" onclick="nextQuestion()" disabled>
+                        Next
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p class="caption">
+            This quiz is for entertainment purposes only and is not a professional psychological assessment.
+        </p>
+    </footer>
+    
+    <script src="js/quiz.js"></script>
+</body>
+</html>

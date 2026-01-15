@@ -1,0 +1,108 @@
+/* ==========================================
+   Landing Page Styles
+   ========================================== */
+
+.landing-container {
+    text-align: center;
+    max-width: 700px;
+}
+
+.landing-content {
+    background-color: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.landing-title {
+    /* Title 1 Style: 48px Bold Syne */
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h1);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-lg);
+    line-height: 1.1;
+}
+
+.landing-description {
+    margin-bottom: var(--spacing-xl);
+}
+
+.landing-description .subtitle {
+    color: var(--color-text-dark);
+    line-height: 1.5;
+}
+
+.landing-description .body-text {
+    color: var(--color-tertiary);
+}
+
+/* Color Badges */
+.color-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    font-size: var(--font-size-body);
+}
+
+.color-badge.red {
+    background-color: rgba(255, 68, 68, 0.15);
+    color: #cc0000;
+}
+
+.color-badge.blue {
+    background-color: rgba(68, 68, 255, 0.15);
+    color: #0000cc;
+}
+
+.color-badge.yellow {
+    background-color: rgba(255, 215, 0, 0.25);
+    color: #b8860b;
+}
+
+.color-badge.green {
+    background-color: rgba(68, 221, 68, 0.15);
+    color: #008000;
+}
+
+/* CTA Section */
+.cta-section {
+    margin-top: var(--spacing-xl);
+}
+
+.btn-large {
+    font-size: var(--font-size-subtitle);
+    padding: var(--spacing-md) var(--spacing-xxl);
+    min-width: 200px;
+}
+
+.cta-section .caption {
+    color: var(--color-tertiary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .landing-content {
+        padding: var(--spacing-lg);
+    }
+    
+    .btn-large {
+        padding: var(--spacing-md) var(--spacing-xl);
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .landing-content {
+        padding: var(--spacing-md);
+    }
+    
+    .landing-description {
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .cta-section {
+        margin-top: var(--spacing-lg);
+    }
+}
